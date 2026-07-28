@@ -1115,7 +1115,7 @@
     "Id": 416,
     "ServiceName": "Azure Storage Accounts",
     "RetiringFeature": "Blob and General-Purpose v1 Storage Accounts",
-    "RetirementDate": "2026-09-01",
+    "RetirementDate": "2026-10-13",
     "Link": "https://azure.microsoft.com/updates/?id=496964",
     "Availability under Impacted Services": "Yes"
   },
